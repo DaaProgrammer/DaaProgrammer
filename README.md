@@ -11,7 +11,7 @@ Welcome to my GitHub profile! I'm a passionate **Full-stack Software Developer**
 
 ## 🛠 Tech Stack
 
-- **Languages:** PHP , Dart, JavaScript, HTML, CSS, C#, SQL
+- **Languages:** PHP , Dart, JavaScript, HTML, CSS, TailWind CSS, Bootstrap, C#, SQL
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
@@ -19,7 +19,7 @@ Welcome to my GitHub profile! I'm a passionate **Full-stack Software Developer**
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=c-sharp&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
-- **Frameworks:** Laravel, CodeIgniter, Flutter
+- **Frameworks:** Laravel, CodeIgniter, Flutter, React.JS
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
 ![CodeIgniter](https://img.shields.io/badge/CodeIgniter-EF4223?style=flat&logo=codeigniter&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
